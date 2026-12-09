@@ -1,0 +1,22 @@
+[project]
+name = "hoopoe"
+version = "0.1.0"
+description = "HoOPOE: A Holography-Optimized Perceptual ObjectivE function"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.4",
+    "numpy>=2.0",
+    "pydantic>=2.6",
+    "ax-platform>=1.1.0",
+    "cvvdp>=0.5.3",
+    "imageio-ffmpeg>=0.5.0",
+    "colour-science>=0.4.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["hoopoe"]
